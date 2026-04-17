@@ -1,0 +1,201 @@
+[
+
+
+  {
+    "questionNo": "Q1",
+    "question": "Where will people live in the year 2150?",
+    "options": [
+      "In a city called Neohara",
+      "In a city called Neotopia",
+      "In a city called Nottingham"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2",
+    "question": "What will move above the streets?",
+    "options": [
+      "Underwater Buses",
+      "Flying Trains",
+      "Flying cars"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q3",
+    "question": "How will children learn in Neotopia?",
+    "options": [
+      "From books",
+      "Through holographic classrooms",
+      "From teachers only"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": "What problem will the city face?",
+    "options": [
+      "Power problem",
+      "Flood",
+      "Traffic jam"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": "How will Lila and Zeno help the city?",
+    "options": [
+      "By leaving the city",
+      "By building new houses",
+      "By fixing the system"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q6",
+    "question": "“He will run fast” is in the simple future tense.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q7",
+    "question": "In the simple future tense, we use “will + verb.”",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8",
+    "question": "“She will cooking dinner” is in the simple future tense.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9",
+    "question": "“They will play tomorrow” shows future time.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q10",
+    "question": "“Will” is also used for the past tense.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Choose the sentence in the simple future tense.",
+    "options": [
+      "He writes a letter.",
+      "He wrote a letter.",
+      "He will write a letter."
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q12",
+    "question": "Choose the sentence in the simple future tense.",
+    "options": [
+      "We will plays outside.",
+      "We will play outside.",
+      "We will playing outside."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Choose the sentence in the simple future tense.",
+    "options": [
+      "I go to the park.",
+      "I will go to the park.",
+      "I will went to the park."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Choose the sentence in the simple future tense.",
+    "options": [
+      "She will eat an apple.",
+      "She will eats an apple.",
+      "She will eating an apple."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Choose the sentence in the simple future tense.",
+    "options": [
+      "They will goes to school.",
+      "They will go to school.",
+      "They going to school."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q16",
+    "question": "Fill in the blank to make it in the simple future tense. <br>He ___ visit his grandma tomorrow.",
+    "options": [
+      "will",
+      "will be",
+      "will has"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q17",
+    "question": "Fill in the blank to make it in the simple future tense. <br>We ___ a movie tonight.",
+    "options": [
+      "will watch",
+      "will watched",
+      "will be watching"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q18",
+    "question": "Fill in the blank to make it in the simple future tense. <br>They ___ us later.",
+    "options": [
+      "will helps",
+      "will help",
+      "will helped"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q19",
+    "question": "Fill in the blank to make it in the simple future tense. <br>She ___ you later.",
+    "options": [
+      "will called",
+      "will calls",
+      "will call"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q20",
+    "question": "Fill in the blank to make it in the simple future tense. <br>I ___ my friend tomorrow.",
+    "options": [
+      "will meet",
+      "will meets",
+      "will meeting"
+    ],
+    "correct": 0
+  }
+
+
+]
